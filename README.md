@@ -3,7 +3,7 @@
 Mirrors configured repositories to the [dune-mirrors](https://github.com/dune-mirrors) org.
 
 <!-- last-updated:start -->
-Mirrors last updated at: 2026-12-23 04:34:10 UTC
+Mirrors last updated at: 2026-12-24 04:40:35 UTC
 <!-- last-updated:end -->
 
 
